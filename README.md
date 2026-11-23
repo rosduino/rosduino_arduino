@@ -1,6 +1,6 @@
 # RosDuino
 
-[Русский](README_RU.md)
+[Инструкция на русском](README_RU.md), учебный курс [Arduino и ROS 2 на роботе TurtleBro](https://learn.voltbro.ru/free/ros2-arduino/)
 
 **ROS 2 for Arduino.** RosDuino turns an Arduino board into a ROS 2 node: the sketch publishes and receives topic messages and calls services. The link to the computer is `Serial`. Sketches use the simple API (`ros.begin`, `ros.subscribe`, `ros.update`).
 
